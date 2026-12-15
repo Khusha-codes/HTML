@@ -1,0 +1,248 @@
+<!-- 1. Student Registration Form
+Scenario: You are tasked with creating a simple student registration form for a school. The form should collect the following details:
+
+Full Name
+Age
+Gender (Male, Female, Other)
+Class (Dropdown for classes 1 to 12)
+Email
+Phone Number
+Submit Button -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <fieldset title="Student Registration Form" style="width: 50%; margin-left: 25%;">
+        <legend>Student Registration Form</legend>
+    
+    <form action="assign 6.html">
+    <table>
+       <tr> 
+        <td>
+           <label for="fn">Full Name : </label>
+         </td>
+        <td>
+            <input type="text" placeholder="Enter Full Name" id="fn" name="fname">
+        </td>
+       </tr>
+
+         <tr>
+                <td>
+                 <label for="age">Age : </label>
+                </td>
+                <td>
+                 <input type="number" placeholder="Enter Age" id="age" name="age">
+                </td>
+          </tr>
+    
+          <tr>
+                <td>
+                 <label for="gender">Gender : </label>
+                </td>
+                <td>
+                 <input type="radio" name="gender" value="male"> Male
+                 <input type="radio" name="gender" value="female"> Female
+                 <input type="radio" name="gender" value="other"> Other
+                </td>
+          </tr>
+    
+          <tr>
+                <td>
+                 <label for="class">Class : </label>
+                </td>
+                <td>
+                 <select name="class" id="class">
+                      <option value="">Select Class</option>
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="7">7</option>
+                      <option value="8">8</option>
+                      <option value="9">9</option>
+                      <option value="10">10</option>
+                      <option value="11">11</option>
+                      <option value="12">12</option>
+                 </select>
+                </td>
+          </tr>
+    
+          <tr> 
+                <td> 
+                 <label for="email">Email : </label> 
+                </td> 
+                <td> 
+                 <input type="email" placeholder="Enter Email" id="email" name="email">
+                </td> 
+          </tr>
+    
+          <tr> 
+                <td> 
+                 <label for="phone">Phone Number : </label> 
+                </td> 
+                <td> 
+                 <input type="tel" placeholder="Enter Phone Number" id="phone" name="phone">
+                </td> 
+          </tr>
+    
+            <tr> 
+                <td colspan="2" style="text-align: center;"> 
+                 <input type="submit" value="Submit">
+                </td> 
+            </tr>
+    </table>
+    </form>
+    </fieldset>
+<!-- Feedback Form
+Scenario: Create a feedback form for an event that includes:
+
+Event Name (Text input)
+Your Name (Text input)
+Rating (Dropdown with options: Excellent, Good, Average, Poor)
+Feedback (Multiline textarea)
+Would you recommend this event to others? (Yes/No using radio buttons)
+Submit and Reset buttons -->
+
+    <fieldset title=" Form" style="width: 50%; margin-left: 25%;">
+        <legend>Feedback Form</legend>
+    
+        <form action="assign 6.html">
+            <table>
+                <tr>
+                    <td>
+                        Event Name :
+                    </td>
+                    <td>
+                         <input type="text" name="ename" placeholder="Enter Event Name">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Your Name :
+                    </td>
+                    <td>
+                        <input type="text" name="yname" placeholder="Enter Your Name">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Rating :
+                    </td>
+                    <td>
+                        <select name="rating">
+                            <option value="">Select Rating</option>
+                            <option value="5">5 - Excellent</option>
+                            <option value="4">4 - Good</option>
+                            <option value="3">3 - Average</option>
+                            <option value="2">2 - Poor</option>
+                            <option value="1">1 - Very Poor</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Feedback :
+                    </td>
+                    <td>
+                        <textarea type="text" multiline="true" name="feedback"  placeholder="Share Your Genuine Feedback....."></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Would you recommend this event to others? :
+                    </td>
+                    <td>
+                        <input type="radio" name="recommend" value="yes"> Yes
+                        <input type="radio" name="recommend" value="no"> No
+                    </td>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+        </table>
+    </form>
+    </fieldset>
+<!-- 3.
+
+Bus Ticket Booking Form
+Scenario: Build a ticket booking form for a bus reservation system. Include:
+
+Passenger Name
+Age
+Gender (Radio buttons)
+Source and Destination (Two dropdowns with at least 5 cities each)
+Date of Travel (Date input)
+Book Ticket button
+Objective: Practice using dropdowns and date inputs effectively.
+IMG-20260929-WA0002.jpg -->
+<fieldset title=" Form" style="width: 50%; margin-left: 25%;">
+        <legend>Bus Ticket Booking Form</legend>
+    
+        <form action="assign 6.html">
+            <table>
+                <tr>
+                    <td>
+                        Passenger Name :
+                    </td>
+                    <td>
+                         <input type="text" name="pname" placeholder="Enter Passenger Name">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Age :
+                    </td>
+                    <td>
+                        <input type="number" name="age" placeholder="Enter Age">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Gender :
+                    </td>
+                    <td>
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                        <input type="radio" name="gender" value="other"> Other
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Destination :
+                    </td>
+                    <td>
+                        <select name="source">
+                            <option value="">Select Source City</option>
+                            <option value="city1">Indore</option>
+                            <option value="city2">Dewas</option>
+                            <option value="city3">Mandshore</option>
+                            <option value="city4">Delhi</option>
+                            <option value="city5">Chennai</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Date of Travel :
+                    </td>
+                    <td>
+                        <input type="date" name="travel_date">
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input type="submit" value="Book Ticket">
+                        <input type="reset" value="Reset">
+                </tr>
+</body>
+</html>

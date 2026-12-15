@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <p>please fill the form carefully.</p>
+    <fieldset title="Personal Information">
+        <legend>Personal Information</legend>
+        <form action="Student.html=">
+            <table>
+            <tr>
+                <td>
+                    Full Name:
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter your full name">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Email:
+                </td>
+                <td>
+                    <input type="text" placeholder="example@gmail.com">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Password:
+                </td>
+                <td>
+                    <input type="password" pattern="[a-zA-Z0-9]{8}">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Date of Birth:
+                </td>
+                <td>
+                    <input type="date">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="gender">Gender</label>
+                </td>
+                <td>
+                    <input type="radio" id="male" name="Gender">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="Gender">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="Gender">
+                    <label for="other">Other</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Phone Number:
+                </td>
+                <td>
+                    <input type="text" pattern="[+91][0-9]{10}">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Profile Photo:
+                </td>
+                <td>
+                    <input type="file" accept=".pdf,.doc,image/*">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Age:
+                </td>
+                <td>
+                    <input type="number" min="18" max="100">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Website:
+                </td>
+                <td>
+                    <input type="url" placeholder="https://example.com">
+                </td>
+            </tr>
+            </fieldset>
+        </table>
+    </form>
+    </fieldset>
+    <fieldset title="Address Details">
+        <legend>Address Details</legend>
+        <form action="Student.html">
+            <table>
+            <tr>
+                <td>
+                    Address:
+                </td>
+                <td>
+                    <textarea name="Address" id="address"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Country:
+                </td>
+                <td>
+                    <select name="Country" id="Country">
+                        <option value="" disabled selected>Select Country</option>
+                        <option value="India">India</option>
+                        <option value="China">China</option>
+                        <option value="Shri Lanka">Shri Lanka</option>
+                        <option value="Pakistan">Pakistan</option>
+                        <option value="America">America</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    State:
+                </td>
+                <td>
+                    <select name="state" id="state">
+                        <option value="" disabled selected>Select State</option>
+                        <option value="MP">Madhya Pradesh</option>
+                        <option value="JK">Jammu Kashmir</option>
+                        <option value="AP">Andra Pradesh</option>
+                        <option value="UP">Utter Pradesh</option>
+                        <option value="GJ">Gujrat</option>
+                        <option value="RJ">Rajesthan</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    City:
+                </td>
+                <td>
+                    <select name="city" id="city">
+                        <option value="" disabled selected>Select City</option>
+                        <option value="Idr">Indore</option>
+                        <option value="Mds">Mandsaur</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Delhi">Delhi</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Pin Code:
+                </td>
+                <td>
+                    <input type="text" pattern="[1-9][0-9]{5}">
+                </td>
+            </tr>
+            </table>
+        </form>
+    </fieldset>
+    <fieldset title="Course Selection">
+    <legend>Course Selection</legend>
+    <form action="Student.html">
+        <table>
+            <tr>
+                <td>
+                    Course Selection
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Select your preferred courses:
+                </td>
+                <td>
+                    <input type="checkbox" id="html">
+                    <label for="html">HTML</label>
+                    <input type="checkbox" id="css">
+                    <label for="css">CSS</label>
+                    <input type="checkbox" id="js">
+                    <label for="js">JavaScript</label>
+                    <input type="checkbox" id="py">
+                    <label for="py">Python</label>
+                    <input type="checkbox" id="c++">
+                    <label for="c++">C++</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Select your favorite subject:
+                </td>
+                <td>
+                    <select name="subject" id="subject">
+                        <option value="maths">Maths</option>
+                        <option value="eng">English</option>
+                        <option value="hindi">Hindi</option>
+                        <option value="sst">Social Science</option>
+                        <option value="sci">Science</option>
+                        <option value="" disabled selected>Select Subject</option>
+                    </select>
+                </td>
+            </tr>
+            </table>
+        </form>
+    </fieldset>
+    <fieldset title="Additional Information">
+    <legend>Additional Information</legend>
+    <form action="Student.html">
+        <table>
+            
+            <tr>
+                <td>
+                    Preferred Time:
+                </td>
+                <td>
+                    <input type="time">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Color Choice:
+                </td>
+                <td>
+                    <input type="color">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Range (Experience):
+                </td>
+                <td>
+                    <input type="range" min="1" max="10">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Uplaod Resume:
+                </td>
+                <td>
+                    <input type="file" accept=".pdf,.doc,image/*">
+                </td>
+            </tr>  
+        </table>
+    </form>
+    </fieldset>
+    <h3>Educational Details</h3>
+    <table>
+        <tr>
+            <th>S.No.</th>
+            <th>Institute Name</th>
+            <th>Degree</th>
+            <th>Year</th>
+            <th>Percentage</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>ABC School</td>
+            <td>10th</td>
+            <td>2019</td>
+            <td>92%</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>XYZ College</td>
+            <td>12th</td>
+            <td>2021</td>
+            <td>88%</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>ABC University</td>
+            <td>B.Tech</td>
+            <td>2025</td>
+            <td>85%</td>
+        </tr>
+    </table>
+    <h3>Hobbies</h3>
+    <ul>
+        <li>Reading</li>
+        <li>Coding</li>
+        <li>Playing Games</li>
+        <li>Traveling</li>
+    </ul>
+    <h3>Instruction</h3>
+    <ol>
+        <li>Fill all the fields.</li>
+        <li>Upload a recent photo.</li>
+        <li>Submit the form</li>
+    </ol>
+    <table>
+        <tr>
+            <td>
+                <h3>Progress</h3>
+            </td>
+            <td>
+                <progress value="70" max="100"></progress>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h3>Skill Meter</h3>
+            </td>
+            <td>
+                <progress value="8" max="10"></progress>
+            </td>
+        </tr>
+    </table>
+    <h5>Sample Image</h5>
+    <img src="134141804003627969.jpg" alt="image not found" height="70px" width="100px">
+    <table>
+        <tr>
+            <td>
+                <h6>Audio Sample</h6>
+            </td>
+            <td>
+                <audio src="Adventures of Gogo.mp3"></audio>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h6>Video Sample</h6>
+            </td>
+            <td>
+                <video src="Video.mp4" height="70px" width="100px"></video>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit">
+            </td>
+            <td>
+                <input type="reset">
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

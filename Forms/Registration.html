@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body bgcolor="Red"><fieldset>
+    <h1>Student Registration Form Using Table in HTML</h1>
+    <form action="Registration.html">
+        <table>
+            <tr>
+                <td>
+                    <label for="fn">First Name </label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter first name" id = "fn" name = "fname">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="ln">Last Name </label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter Last name" id = "ln" name = "lname">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="email">Email ID</label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter email ID" id = "email" name = "email">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="mobile">Mobile Number</label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter mobile number" pattern="[0-9]{10}" id="mobile" name="mobile">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Gender</label>
+                </td>
+                <td>
+                    <input type="radio" id="male" name="gender" value = male>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value = female>
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Date of Birth(DOB)</label>
+                </td>
+                <td>
+                    <select name="day" id="day">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="" disabled selected>Day</option>
+                    </select>
+                    <select name="mon" id="mon">
+                        <option value="jan">Jan</option>
+                        <option value="feb">feb</option>
+                        <option value="mar">mar</option>
+                        <option value="apr">apr</option>
+                        <option value="may">may</option>
+                        <option value="jun">Jun</option>
+                        <option value="jul">Jul</option>
+                        <option value="aug">aug</option>
+                        <option value="sep">sep</option>
+                        <option value="oct">oct</option>
+                        <option value="nov">nov</option>
+                        <option value="dec">dec</option>
+                        <option value="" disabled selected>Month</option>
+                    </select>
+                    <select name="year" id="y">
+                        <option value="2004">2004</option>
+                        <option value="2005">2005</option>
+                        <option value="2006">2006</option>
+                        <option value="2007">2007</option>
+                        <option value="" disabled selected>Year</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="add">Address</label>
+                </td>
+                <td>
+                    <textarea name="add" id="add"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="city">City </label>
+                </td>
+                <td>
+                    <input type="text" placeholder="City" id = "city" name = "city">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="pin">Pin Code </label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Pin Code" id = "pin" name = "pin">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="state">State </label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter first name" id = "fn" name = "fname">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="country">Country </label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter first name" id = "fn" name = "fname">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Hobbies           </label>
+                </td>
+                <td>
+                    <input type="checkbox" id="draw" name="hobbies" value="drawing">
+                    <label for="draw">Drawing</label>
+                    <input type="checkbox" id="sing" name="hobbies" value="singing">
+                    <label for="sing">Singing</label>
+                    <input type="checkbox" id="dance" name="hobbies" value="dancing">
+                    <label for="dance">Dancing</label>
+                    <input type="checkbox" id="sketch" name="hobbies" value="sketching">
+                    <label for="sketch">Sketching</label>
+                    <input type="checkbox" id="otr" name="hobbies" value="other">
+                    <label for="otr">Other</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Qualification</label>
+                </td>
+                <td>
+                    <table>
+                        <tr>
+                            <td>
+                                <input type="checkbox" id="10" name="10th" value="10th">
+                                <label for="10">High School(10th)</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="checkbox" id="12" name="12th" value="12th">
+                                <label for="12">Higher School(12th)</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="checkbox" id="bachelors" name="Graduation" value="Graduation">
+                                <label for="bachelors">Graduation(Bachelors)</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="checkbox" id="Post" name="Masters" value="Masters">
+                                <label for="Post">Post Graduation(Masters)</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="checkbox" id="Phd" name="Phd" value="Phd">
+                                <label for="Phd">Phd</label>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Courses Applied for</label>
+                </td>
+                <td>
+                    <table>
+                        <tr>
+                            <td>
+                                <input type="radio" id="bca">
+                                <label for="bca">BCA</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" id="b.com">
+                                <label for="b.com">B.Com</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" id="b.sc">
+                                <label for="b.sc">B.Sc</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" id="ba">
+                                <label for="ba">BA</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" id="mca">
+                                <label for="mca">MCA</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" id="m.com">
+                                <label for="m.com">M.Com</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" id="m.sc">
+                                <label for="m.sc">M.Sc</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" id="ma">
+                                <label for="ma">MA</label>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit">
+                    <input type="reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+    </fieldset>
+</body>
+</html>
